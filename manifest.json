@@ -1,0 +1,16 @@
+{
+  "name": "MobileParts Pro",
+  "short_name": "MobileParts",
+  "description": "Mobile Parts Shop Management",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080812",
+  "theme_color": "#080812",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
